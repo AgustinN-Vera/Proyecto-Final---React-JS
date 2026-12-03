@@ -1,0 +1,7 @@
+.detail-wrapper {
+  max-width: 560px;
+}
+
+.detail-wrapper .item-media {
+  aspect-ratio: 16 / 10;
+}

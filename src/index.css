@@ -1,0 +1,124 @@
+:root {
+  --color-primary: #2f6b4f;
+  --color-primary-hover: #24543d;
+  --color-primary-light: #e6f0ea;
+  --color-bg: #faf8f3;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-text-muted: #555555;
+  --color-danger: #c0392b;
+  --color-danger-hover: #a53125;
+  --color-border: #dce5df;
+  --radius: 8px;
+  --shadow-sm: 0 2px 8px rgba(34, 34, 34, 0.06);
+  --shadow-md: 0 6px 18px rgba(47, 107, 79, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-text);
+  line-height: 1.25;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease,
+    border-color 0.2s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--color-primary-light);
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.bg-primary,
+.bg-success {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.bg-primary:hover:not(:disabled),
+.bg-success:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.bg-delete {
+  background-color: var(--color-danger);
+  border-color: var(--color-danger);
+  color: #ffffff;
+}
+
+.bg-delete:hover:not(:disabled) {
+  background-color: var(--color-danger-hover);
+  border-color: var(--color-danger-hover);
+}
+
+.primary {
+  color: #ffffff;
+}
+
+.error {
+  color: var(--color-danger);
+  font-size: 0.875rem;
+  margin-top: 0.35rem;
+}
+
+.status-message {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+}

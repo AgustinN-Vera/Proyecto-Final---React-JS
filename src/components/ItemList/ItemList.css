@@ -1,0 +1,21 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.item-link {
+  display: block;
+  height: 100%;
+  min-width: 0;
+}
+
+.item-link .item-body {
+  min-width: 0;
+}
+
+.item-link .item-description {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
