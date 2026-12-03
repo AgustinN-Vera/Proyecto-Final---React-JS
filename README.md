@@ -2,13 +2,12 @@
 
 Tienda online de plantas y macetas, hecha con React como entrega final del curso. Los productos se leen desde Firestore, se pueden cargar desde un panel de administración con login y las imágenes se suben a ImgBB.
 
-**Sitio publicado:** https://brote-puce.vercel.app/
-
+**Sitio publicado:** `https://brote-tt.vercel.app/`
 ## Acceso al panel de administración
 
 Para probar la carga de productos hay que ingresar al login del panel:
 
-- **Ruta:** `/admin/login` (por ejemplo `https://TU-SITIO/admin/login`)
+- **Ruta:** `https://brote-tt.vercel.app/admin/login`
 - **Usuario:** `admin@admin.com`
 - **Contraseña:** `admin123`
 
